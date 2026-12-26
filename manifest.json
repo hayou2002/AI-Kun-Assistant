@@ -3,13 +3,13 @@
   "name": "AI坤助手",
   "version": "0.2.0",
   "entrypoint": "ai_kun.py",
-  "permissions": ["assistant:read"],
+  "permissions": ["assistant:read", "wallet:write", "api_key:reveal"],
   "network": {
-    "methods": ["GET"],
+    "methods": ["GET", "POST"],
     "paths": ["/api/user/read"],
     "redirects": false,
     "max_response_bytes": 2000000
   },
-  "write_operations": [],
+  "write_operations": ["redeem", "reveal_key"],
   "forbidden": ["arbitrary_url", "arbitrary_shell", "arbitrary_file_path", "admin_api"]
 }

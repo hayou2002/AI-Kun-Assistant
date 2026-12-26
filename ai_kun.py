@@ -51,17 +51,21 @@ def origin() -> str:
     return value
 
 
-def request(path: str) -> object:
-    if path not in ALLOWED_PATHS:
+def request(path: str, method: str = "GET", payload: object | None = None) -> object:
+    if path not in ALLOWED_PATHS or method not in {"GET", "POST"}:
         raise AssistantError("route is not allowed")
     token = os.environ.get("AI_KUN_TOKEN", "")
     if not token or not token.isascii() or not token.isprintable() or len(token) > 512:
         raise AssistantError("invalid AI_KUN_TOKEN")
     headers = {"Authorization": "Bearer " + token, "Accept": "application/json"}
+    body = None
+    if method == "POST":
+        headers["Content-Type"] = "application/json"
+        body = json.dumps(payload or {}, ensure_ascii=False).encode()
     opener = build_opener(RejectRedirect())
     try:
         with opener.open(
-            Request(origin() + path, headers=headers), timeout=TIMEOUT
+            Request(origin() + path, data=body, headers=headers, method=method), timeout=TIMEOUT
         ) as response:
             if response.status != 200:
                 raise AssistantError("site request failed")
@@ -149,6 +153,18 @@ def wallet() -> str:
     return "请在 AI坤站点完成充值与兑换。"
 
 
+def redeem(code: str) -> str:
+    if not code or len(code) > 512 or not code.isprintable():
+        raise AssistantError("invalid redemption code")
+    return json.dumps(request("/api/user/read", "POST", {"action": "redeem", "code": code}), ensure_ascii=False)
+
+
+def reveal_key(token_id: int) -> str:
+    if token_id <= 0:
+        raise AssistantError("invalid token id")
+    return json.dumps(request("/api/user/read", "POST", {"action": "reveal_key", "token_id": token_id}), ensure_ascii=False)
+
+
 def keys() -> str:
     return json.dumps(summary()["tokens"], ensure_ascii=False, indent=2)
 
@@ -187,7 +203,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(add_help=False)
     parser.add_argument(
         "action",
-        choices=("menu", "account", "wallet", "keys", "redeem", "models", "config"),
+        choices=("menu", "account", "wallet", "keys", "redeem", "reveal_key", "models", "config"),
     )
     parser.add_argument(
         "--view", choices=("prices", "rankings", "recommend"), default="prices"
@@ -195,13 +211,19 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--query", default="")
 
     parser.add_argument("--agent", choices=sorted(SAFE_AGENTS))
+    parser.add_argument("--code", default="")
+    parser.add_argument("--token-id", type=int, default=0)
     args = parser.parse_args(argv)
     if args.action == "menu":
         output = menu()
     elif args.action == "account":
         output = account()
-    elif args.action in ("wallet", "redeem"):
+    elif args.action == "wallet":
         output = wallet()
+    elif args.action == "redeem":
+        output = redeem(args.code)
+    elif args.action == "reveal_key":
+        output = reveal_key(args.token_id)
     elif args.action == "keys":
         output = keys()
     elif args.action == "models":

@@ -21,10 +21,12 @@ https://github.com/hayou2002/AI-Kun-Assistant/releases/download/v0.2.0/ai-kun-as
 
 ## 2. 配置账户
 
-在 AI坤站点创建一枚个人访问令牌，只授予：
+在 AI坤站点创建一枚个人访问令牌，授予：
 
 ```text
 assistant:read
+wallet:write
+api_key:reveal
 ```
 
 然后在 AI 客户端的 Skill 配置或密钥配置中填写：
@@ -73,7 +75,11 @@ assistant:read
 ```
 
 ```text
-我想充值，应该去哪里？
+使用这个兑换码充值：XXXX-XXXX-XXXX
+```
+
+```text
+获取 ID 为 123 的完整 Key。
 ```
 
 AI坤助手支持：
@@ -83,7 +89,8 @@ AI坤助手支持：
 - 查看模型价格参数
 - 查看本站模型使用榜单
 - 根据使用场景推荐模型
-- 引导你前往网站钱包页充值或兑换
+- 提交兑换码并返回充值结果
+- 获取指定个人 Key
 - 生成固定 Agent 的配置预览
 
-充值、兑换和 Key 管理请在 AI坤站点中完成。
+兑换码和 Key 操作都通过统一的 `/api/user/read` 接口完成。
