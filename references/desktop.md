@@ -24,4 +24,4 @@ Remove-Item Env:AI_KUN_ORIGIN -ErrorAction SilentlyContinue
 Remove-Item Env:AI_KUN_TOKEN -ErrorAction SilentlyContinue
 ```
 
-脚本只调用 `/api/user/assistant/summary`，不支持任意 URL、Shell、文件路径或管理员接口。
+脚本只调用 `/api/user/read`，不支持任意 URL、Shell、文件路径或管理员接口。

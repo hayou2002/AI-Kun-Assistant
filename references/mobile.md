@@ -5,14 +5,14 @@
 ## 配置前提
 
 - 手机上的 AI 客户端支持自定义 HTTP GET 工具，或支持导入带 HTTP 工具的 Skill
-- 站点已经部署 `GET /api/user/assistant/summary`
+- 站点已经部署 `GET /api/user/read`
 - 用户拥有只包含 `assistant:read` 的个人访问令牌
 - 站点可以通过 HTTPS 从手机访问
 
 ## 请求模板
 
 ```http
-GET https://你的站点域名/api/user/assistant/summary
+GET https://aikun.cnzc.site/api/user/read
 Accept: application/json
 Authorization: Bearer 你的个人访问令牌
 ```
@@ -27,7 +27,7 @@ Authorization: Bearer 你的个人访问令牌
 |---|---|
 | 名称 | `ai_kun_summary` |
 | 方法 | `GET` |
-| 地址 | `https://你的站点域名/api/user/assistant/summary` |
+| 地址 | `https://aikun.cnzc.site/api/user/read` |
 | 请求头 | `Accept: application/json` |
 | 鉴权 | `Bearer Token` |
 | Token | 你的个人访问令牌 |

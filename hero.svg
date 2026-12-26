@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
-<title id="title">AI坤助手</title><desc id="desc">AI坤助手手机端个人管家，提供账户、钱包、模型和配置四个入口。</desc>
+<title id="title">AI坤助手</title><desc id="desc">AI坤助手个人管家，提供账户、钱包、模型和 Key 四个入口。</desc>
 <defs><clipPath id="round"><rect width="1200" height="420" rx="34"/></clipPath><filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#b9a786" flood-opacity=".22"/></filter></defs>
 <g clip-path="url(#round)">
 <rect width="1200" height="420" fill="#fffaf1"/><circle cx="1050" cy="-10" r="210" fill="#f8e8c9"/><circle cx="1135" cy="350" r="165" fill="#e4f2e8"/><path d="M0 360C190 300 350 414 565 350s410-22 635 23v47H0Z" fill="#edf6ed"/>
@@ -18,13 +18,13 @@
  <text x="0" y="21" font-size="14" font-weight="800" letter-spacing="4" fill="#e37555">AI KUN ASSISTANT</text>
  <text x="0" y="94" font-size="68" font-weight="850" fill="#345a5a">AI坤助手</text>
  <text x="4" y="137" font-size="22" fill="#69827e">你的 AI 站点个人管家</text>
- <text x="4" y="178" font-size="15" fill="#82918b">手机直接调用 · 电脑脚本兼容 · 只读安全摘要</text>
+ <text x="4" y="178" font-size="15" fill="#82918b">账户 · 钱包 · 模型 · Key</text>
  <g transform="translate(0 213)">
   <rect width="150" height="46" rx="23" fill="#f08a68"/><text x="75" y="29" text-anchor="middle" font-size="15" font-weight="700" fill="#fffaf1">我的账户</text>
   <rect x="164" width="150" height="46" rx="23" fill="#f3cf6b"/><text x="239" y="29" text-anchor="middle" font-size="15" font-weight="700" fill="#345a5a">充值与兑换</text>
   <rect y="60" width="150" height="46" rx="23" fill="#79cba8"/><text x="75" y="89" text-anchor="middle" font-size="15" font-weight="700" fill="#345a5a">模型广场</text>
   <rect x="164" y="60" width="150" height="46" rx="23" fill="#a9c9df"/><text x="239" y="89" text-anchor="middle" font-size="15" font-weight="700" fill="#345a5a">配置中心</text>
  </g>
- <rect x="0" y="342" width="330" height="34" rx="17" fill="#eef8f1" stroke="#b8dfcb"/><circle cx="20" cy="359" r="5" fill="#79cba8"/><text x="36" y="364" font-family="Consolas,monospace" font-size="12" fill="#4d716c">assistant:read · HTTPS · read-only</text>
+ <rect x="0" y="342" width="330" height="34" rx="17" fill="#eef8f1" stroke="#b8dfcb"/><circle cx="20" cy="359" r="5" fill="#79cba8"/><text x="36" y="364" font-family="Consolas,monospace" font-size="12" fill="#4d716c">GET /user/read · HTTPS · safe</text>
 </g>
 </g></svg>

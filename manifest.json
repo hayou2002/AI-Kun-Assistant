@@ -5,16 +5,10 @@
   "entrypoint": "ai_kun.py",
   "permissions": ["assistant:read"],
   "network": {
-    "methods": ["GET", "POST"],
-    "paths": ["/api/user/assistant/summary", "/api/user/assistant/mcp"],
+    "methods": ["GET"],
+    "paths": ["/api/user/read"],
     "redirects": false,
-    "max_response_bytes": 2000000,
-    "mcp": {
-      "transport": "Streamable HTTP JSON",
-      "path": "/api/user/assistant/mcp",
-      "tool": "ai_kun_summary",
-      "protocol_versions": ["2025-03-26", "2025-06-18"]
-    }
+    "max_response_bytes": 2000000
   },
   "write_operations": [],
   "forbidden": ["arbitrary_url", "arbitrary_shell", "arbitrary_file_path", "admin_api"]

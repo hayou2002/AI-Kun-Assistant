@@ -3,7 +3,7 @@
 ## 固定接口
 
 ```http
-GET /api/user/assistant/summary
+GET /api/user/read
 Authorization: Bearer <personal-access-token>
 Accept: application/json
 ```

@@ -18,7 +18,7 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener
 MAX_RESPONSE = 2_000_000
 TIMEOUT = 8
 ALLOWED_PATHS = {
-    "/api/user/assistant/summary",
+    "/api/user/read",
 }
 SAFE_AGENTS = {"claude-code", "codex", "opencode", "cursor", "openai-compatible"}
 
@@ -114,7 +114,7 @@ def project(row, fields):
 
 
 def summary():
-    data = request("/api/user/assistant/summary")
+    data = request("/api/user/read")
     if not isinstance(data, dict):
         raise AssistantError("invalid summary")
     result = {
@@ -146,7 +146,7 @@ def account():
 
 
 def wallet() -> str:
-    return "充值请在网站的钱包页面完成。AI坤助手不接收、保存或转发兑换码。"
+    return "请在 AI坤站点完成充值与兑换。"
 
 
 def keys() -> str:
