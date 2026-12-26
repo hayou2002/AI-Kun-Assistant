@@ -4,7 +4,7 @@
 
 **手机不装 Python，直接通过 HTTPS 查询你的 AI 站点。电脑也可以用标准库脚本。**
 
-[下载用户版 ZIP](https://github.com/hayou2002/AI-Kun-Assistant/releases/tag/v0.1.0) · [当前源代码](https://github.com/hayou2002/AI-Kun-Assistant) · Python 3.11+ 仅用于电脑兼容模式
+[下载用户版 ZIP](https://github.com/hayou2002/AI-Kun-Assistant/releases/download/v0.2.0/ai-kun-assistant-0.2.0.zip) · [当前源代码](https://github.com/hayou2002/AI-Kun-Assistant) · Python 3.11+ 仅用于电脑兼容模式
 
 ## 先看你要哪种方式
 
