@@ -1,46 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
- <title id="title">AI坤助手</title>
- <desc id="desc">AI坤助手的四个用户功能：我的账户、充值与兑换、模型广场、配置中心，支持手机直连和电脑兼容。</desc>
- <defs>
-  <clipPath id="hero-clip"><rect width="1200" height="430" rx="32"/></clipPath>
-  <filter id="card-shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#17424a" flood-opacity=".16"/></filter>
-  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff9ef"/><stop offset="1" stop-color="#f4eadb"/></linearGradient>
- </defs>
- <g clip-path="url(#hero-clip)">
-  <rect width="1200" height="430" fill="url(#paper)"/>
-  <circle cx="1090" cy="30" r="170" fill="#d9eee7" opacity=".62"/>
-  <circle cx="1090" cy="30" r="115" fill="none" stroke="#9ecfc3" stroke-width="2" opacity=".6"/>
-  <path d="M0 365C190 312 318 404 486 354s363-39 714 18v58H0Z" fill="#e3f0e8"/>
-  <g font-family="Inter,Segoe UI,Microsoft YaHei,sans-serif">
-   <text x="62" y="59" font-size="14" font-weight="800" letter-spacing="3" fill="#df6849">AI KUN ASSISTANT</text>
-   <text x="62" y="126" font-size="57" font-weight="850" fill="#173b42">AI坤助手</text>
-   <text x="66" y="166" font-size="21" fill="#4a6b6e">手机直连的 AI 站点个人管家</text>
-   <text x="66" y="208" font-size="15" fill="#668080">账户 · 钱包入口 · 模型广场 · 配置预览</text>
-   <rect x="62" y="244" width="250" height="38" rx="19" fill="#173b42"/>
-   <circle cx="84" cy="263" r="6" fill="#82d6bb"/><text x="102" y="269" font-family="Consolas,monospace" font-size="13" fill="#fff9ef">assistant:read / HTTPS</text>
-   <text x="66" y="327" font-size="13" fill="#7c9692">只读摘要 · 不接收兑换码 · 不暴露完整 Key</text>
-  </g>
-  <g transform="translate(390 68)" filter="url(#card-shadow)">
-   <rect width="748" height="300" rx="22" fill="#173b42"/>
-   <rect width="748" height="46" rx="22" fill="#214e55"/>
-   <circle cx="28" cy="23" r="5" fill="#ef9a7b"/><circle cx="47" cy="23" r="5" fill="#f3c86b"/><circle cx="66" cy="23" r="5" fill="#82d6bb"/>
-   <text x="94" y="29" font-family="Consolas,monospace" font-size="12" fill="#b9d7d1">AI坤助手 / safe summary</text>
-   <g transform="translate(28 70)">
-    <rect width="210" height="96" rx="14" fill="#f7eee0"/>
-    <circle cx="28" cy="29" r="14" fill="#df6849"/><path d="M21 29h14M28 22v14" stroke="#fff9ef" stroke-width="3"/>
-    <text x="56" y="29" font-size="16" font-weight="700" fill="#173b42">我的账户</text><text x="56" y="56" font-family="Consolas,monospace" font-size="13" fill="#4a6b6e">quota 128,400</text><text x="56" y="76" font-size="11" fill="#78908e">余额 · 用量</text>
-    <rect x="230" width="210" height="96" rx="14" fill="#fff8ec"/><circle cx="258" cy="29" r="14" fill="#f3c86b"/><path d="M251 29h14M258 22v14" stroke="#173b42" stroke-width="3"/><text x="286" y="29" font-size="16" font-weight="700" fill="#173b42">充值与兑换</text><text x="286" y="56" font-size="13" fill="#4a6b6e">网站钱包</text><text x="286" y="76" font-size="11" fill="#78908e">助手不接收兑换码</text>
-    <rect y="112" width="210" height="96" rx="14" fill="#e7f3ed"/><circle cx="28" cy="141" r="14" fill="#82d6bb"/><path d="M20 146l8-10 8 10" fill="none" stroke="#173b42" stroke-width="3"/><text x="56" y="141" font-size="16" font-weight="700" fill="#173b42">模型广场</text><text x="56" y="168" font-size="13" fill="#4a6b6e">prices · rankings</text><text x="56" y="188" font-size="11" fill="#78908e">按场景解释推荐</text>
-    <rect x="230" y="112" width="210" height="96" rx="14" fill="#e9eff5"/><circle cx="258" cy="141" r="14" fill="#78a9c3"/><path d="M251 141h14M258 134v14" stroke="#fff9ef" stroke-width="3"/><text x="286" y="141" font-size="16" font-weight="700" fill="#173b42">配置中心</text><text x="286" y="168" font-family="Consolas,monospace" font-size="13" fill="#4a6b6e">Codex · Cursor</text><text x="286" y="188" font-size="11" fill="#78908e">只预览，不写文件</text>
-   </g>
-   <g transform="translate(490 70)">
-    <rect width="226" height="208" rx="16" fill="#102d35" stroke="#82d6bb" stroke-opacity=".5"/>
-    <text x="18" y="28" font-family="Consolas,monospace" font-size="11" fill="#82d6bb">GET /assistant/summary</text>
-    <text x="18" y="64" font-family="Consolas,monospace" font-size="13" fill="#b9d7d1">balance</text><text x="142" y="64" font-family="Consolas,monospace" font-size="13" fill="#f3c86b">128400</text>
-    <text x="18" y="92" font-family="Consolas,monospace" font-size="13" fill="#b9d7d1">requests</text><text x="142" y="92" font-family="Consolas,monospace" font-size="13" fill="#f3c86b">2318</text>
-    <text x="18" y="120" font-family="Consolas,monospace" font-size="13" fill="#b9d7d1">models</text><text x="142" y="120" font-family="Consolas,monospace" font-size="13" fill="#f3c86b">42</text>
-    <path d="M18 145H208" stroke="#82d6bb" stroke-opacity=".3"/><text x="18" y="173" font-family="Consolas,monospace" font-size="11" fill="#82d6bb">safe / read-only</text><text x="18" y="193" font-family="Consolas,monospace" font-size="11" fill="#b9d7d1">mobile or desktop</text>
-   </g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">AI坤助手</title><desc id="desc">AI坤助手手机端个人管家，提供账户、钱包、模型和配置四个入口。</desc>
+<defs><clipPath id="round"><rect width="1200" height="420" rx="34"/></clipPath><filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#b9a786" flood-opacity=".22"/></filter></defs>
+<g clip-path="url(#round)">
+<rect width="1200" height="420" fill="#fffaf1"/><circle cx="1050" cy="-10" r="210" fill="#f8e8c9"/><circle cx="1135" cy="350" r="165" fill="#e4f2e8"/><path d="M0 360C190 300 350 414 565 350s410-22 635 23v47H0Z" fill="#edf6ed"/>
+<g transform="translate(78 40)" filter="url(#shadow)">
+ <rect width="278" height="338" rx="31" fill="#ffffff" stroke="#eadfca" stroke-width="3"/>
+ <rect x="12" y="12" width="254" height="314" rx="23" fill="#fffdf9"/>
+ <rect x="101" y="20" width="76" height="5" rx="3" fill="#eadfca"/>
+ <circle cx="139" cy="72" r="31" fill="#f08a68"/><path d="M120 72h38M139 53v38" stroke="#fffaf1" stroke-width="7" stroke-linecap="round"/>
+ <text x="139" y="126" text-anchor="middle" font-family="Inter,Microsoft YaHei,sans-serif" font-size="21" font-weight="800" fill="#345a5a">AI坤助手</text>
+ <text x="139" y="149" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#82918b">今天想查什么？</text>
+ <rect x="28" y="175" width="222" height="39" rx="12" fill="#eef8f1"/><circle cx="50" cy="194" r="8" fill="#79cba8"/><text x="70" y="199" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#345a5a">我还剩多少额度？</text>
+ <rect x="28" y="224" width="106" height="55" rx="12" fill="#fff1e6"/><text x="42" y="246" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#a36c59">账户余额</text><text x="42" y="267" font-family="Consolas,monospace" font-size="16" font-weight="700" fill="#345a5a">128,400</text>
+ <rect x="144" y="224" width="106" height="55" rx="12" fill="#edf3fa"/><text x="158" y="246" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#64809b">今日请求</text><text x="158" y="267" font-family="Consolas,monospace" font-size="16" font-weight="700" fill="#345a5a">2,318</text>
+</g>
+<g transform="translate(440 58)" font-family="Inter,Microsoft YaHei,sans-serif">
+ <text x="0" y="21" font-size="14" font-weight="800" letter-spacing="4" fill="#e37555">AI KUN ASSISTANT</text>
+ <text x="0" y="94" font-size="68" font-weight="850" fill="#345a5a">AI坤助手</text>
+ <text x="4" y="137" font-size="22" fill="#69827e">你的 AI 站点个人管家</text>
+ <text x="4" y="178" font-size="15" fill="#82918b">手机直接调用 · 电脑脚本兼容 · 只读安全摘要</text>
+ <g transform="translate(0 213)">
+  <rect width="150" height="46" rx="23" fill="#f08a68"/><text x="75" y="29" text-anchor="middle" font-size="15" font-weight="700" fill="#fffaf1">我的账户</text>
+  <rect x="164" width="150" height="46" rx="23" fill="#f3cf6b"/><text x="239" y="29" text-anchor="middle" font-size="15" font-weight="700" fill="#345a5a">充值与兑换</text>
+  <rect y="60" width="150" height="46" rx="23" fill="#79cba8"/><text x="75" y="89" text-anchor="middle" font-size="15" font-weight="700" fill="#345a5a">模型广场</text>
+  <rect x="164" y="60" width="150" height="46" rx="23" fill="#a9c9df"/><text x="239" y="89" text-anchor="middle" font-size="15" font-weight="700" fill="#345a5a">配置中心</text>
  </g>
-</svg>
+ <rect x="0" y="342" width="330" height="34" rx="17" fill="#eef8f1" stroke="#b8dfcb"/><circle cx="20" cy="359" r="5" fill="#79cba8"/><text x="36" y="364" font-family="Consolas,monospace" font-size="12" fill="#4d716c">assistant:read · HTTPS · read-only</text>
+</g>
+</g></svg>
