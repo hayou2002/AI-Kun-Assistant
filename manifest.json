@@ -1,17 +1,12 @@
 {
   "id": "ai-kun-assistant",
   "name": "AI坤助手",
-  "version": "0.1.0",
-  "runtime": "python3.11+",
+  "version": "0.2.0",
   "entrypoint": "ai_kun.py",
-  "permissions": [
-    "assistant:read"
-  ],
+  "permissions": ["assistant:read"],
   "network": {
     "methods": ["GET"],
-    "paths": [
-      "/api/user/assistant/summary"
-    ],
+    "paths": ["/api/user/assistant/summary"],
     "redirects": false,
     "max_response_bytes": 2000000
   },
